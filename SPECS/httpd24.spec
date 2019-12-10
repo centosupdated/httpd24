@@ -15,7 +15,7 @@
 Summary:       Package that installs %scl
 Name:          %scl_name
 Version:       1.1
-Release:       18%{?dist}
+Release:       19%{?dist}
 License:       GPLv2+
 Group: Applications/File
 Source0: README
@@ -176,6 +176,9 @@ restorecon -R %{_scl_root} >/dev/null 2>&1 || :
 %{_root_sysconfdir}/rpm/macros.%{scl_name_base}-scldevel
 
 %changelog
+* Wed Aug  7 2019 Joe Orton <jorton@redhat.com> - 1.1-19
+- rebuild (#1696527)
+
 * Tue Jun 06 2017 Luboš Uhliarik <luhliari@redhat.com> - 1.1-18
 - rebuild
 - Resolves: #1457316 - [RFE] please consider using scl_package_override
